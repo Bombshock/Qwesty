@@ -2,6 +2,11 @@
 
 All notable changes to Qwesty are documented here.
 
+## [1.2] - 2026-12-13
+
+### Changed
+- **Ready for patch 12.2** — the TOC now declares the live 12.1.7 client and the 12.2.0 PTR (`120107, 120200`), so the addon loads without an "out of date" flag on either and keeps working the day 12.2 goes live. The old `120007`/`120100` numbers are dropped, since no client runs them any more. No code uses an API that 12.2.0 removes.
+
 ## [1.1] - 2026-08-01
 
 **Preparation for patch 12.1 — no new features.** This release exists so Qwesty is ready when 12.1 lands; how it accepts and turns in quests is unchanged.
